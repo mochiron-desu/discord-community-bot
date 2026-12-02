@@ -110,7 +110,7 @@ docs/
 ## Quick Start
 
 ### Prerequisites
-- **Node.js 20+** and **npm**
+- **Node.js 22+** and **npm**
 - A Discord Bot Application from the [Discord Developer Portal](https://discord.com/developers/applications)
 
 ### 1. Install Dependencies
